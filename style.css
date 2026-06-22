@@ -1,0 +1,488 @@
+/* ==========================================================================
+   1. GLOBAL STYLES & RESET
+   ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Kantumruuy+Pro:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #fffcf9;
+    color: #1e1e2a;
+    scroll-behavior: smooth;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 2rem 2rem 4rem;
+}
+
+/* Page Control Styling */
+.page {
+    animation: fadePage 0.3s ease;
+}
+@keyframes fadePage {
+    from { opacity: 0; transform: translateY(10px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+
+/* Buttons */
+.btn-primary {
+    background: #e91e63;
+    color: white;
+    border: none;
+    padding: 1rem 2.5rem; 
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(233, 30, 99, 0.3);
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 25px rgba(233, 30, 99, 0.4);
+    background: #d81b60;
+}
+
+.section-title {
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin: 2.5rem 0 2rem;
+    border-left: 6px solid #e91e63;
+    padding-left: 1rem;
+}
+
+/* ==========================================================================
+   2. NAVIGATION BAR
+   ========================================================================== */
+.glass-nav {
+    width: 100%;
+    background: rgba(255, 248, 245, 0.96);
+    backdrop-filter: blur(14px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(233, 30, 99, 0.15);
+}
+
+.nav-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 1000;
+    background: linear-gradient(135deg, #d61c4e, #ff7b9c);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-decoration: none;
+    font-family: 'Playfair Display', serif;
+    cursor: pointer;
+}
+
+.nav-links {
+    display: flex;
+    gap: 0.8rem;
+    list-style: none;
+    align-items: center;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.6rem 1.2rem;
+    border-radius: 40px;
+    color: #2c2c3a;
+    transition: all 0.2s;
+}
+
+.nav-links li a:hover, .nav-links li a.active-page {
+    background: #e91e63;
+    color: white;
+    box-shadow: 0 6px 14px rgba(233, 30, 99, 0.25);
+}
+
+.cart-icon {
+    position: relative;
+    cursor: pointer;
+    font-size: 1.6rem;
+    color: #2c2c3a;
+    background: #f0eef2;
+    padding: 0.5rem 0.9rem;
+    border-radius: 50px;
+    transition: 0.2s;
+}
+.cart-icon:hover { background: #e91e63; color: white; }
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: #e91e63;
+    color: white;
+    font-size: 0.7rem;
+    font-weight: bold;
+    border-radius: 30px;
+    padding: 0.2rem 0.5rem;
+    min-width: 20px;
+}
+
+/* ==========================================================================
+   3. HOME PAGE (HERO & BEST SELLERS)
+   ========================================================================== */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    background: radial-gradient(ellipse at 80% 20%, #fff2ef, #fff9f7);
+    border-radius: 3rem;
+    padding: 4rem 3rem; 
+    margin-bottom: 3rem;
+}
+
+.hero-text { flex: 1.2; }
+.hero-text h1 {
+    font-size: clamp(2.5rem, 4.5vw, 3.8rem); 
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+.hero-text .accent {
+    background: linear-gradient(120deg, #e91e63, #ff8a5c);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+.hero-text p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 2rem;
+}
+.hero-image { flex: 1; text-align: right; }
+.hero-image img {
+    width: 100%;
+    max-width: 520px; 
+    border-radius: 2rem;
+    height: auto; 
+    object-fit: contain;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+/* Best Sellers Section */
+.best-sellers-section {
+    font-family: 'Kantumruuy Pro', sans-serif;
+    padding: 60px 20px;
+    background-color: #fffafb; 
+    text-align: center;
+}
+.best-sellers-section .container { max-width: 1200px; margin: 0 auto; }
+.best-sellers-section .section-title {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 10px;
+    font-weight: 600;
+    border-left: none;
+    padding-left: 0;
+}
+.section-subtitle {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+/* ==========================================================================
+   4. PRODUCT CARD SYSTEM
+   ========================================================================== */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 2rem;
+}
+.product-card {
+    background: white;
+    border-radius: 1.8rem;
+    overflow: hidden;
+    transition: 0.25s;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.03);
+    border: 1px solid rgba(233,30,99,0.1);
+    position: relative;
+}
+.product-card:hover { transform: translateY(-6px); box-shadow: 0 20px 35px rgba(233,30,99,0.12); }
+
+.product-image { position: relative; background-color: #f5f5f5; }
+.product-image img { width: 100%; height: auto; display: block; }
+.badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #ff4d7d;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+.btn-add-to-cart {
+    width: 100%;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+.btn-add-to-cart:hover { background-color: #ff4d7d; }
+
+/* Dynamic Products Page Styling */
+.product-img { width: 100%; height: 260px; object-fit: cover; }
+.product-info { padding: 1.2rem 1rem 1.5rem; text-align: left; }
+.product-info h3, .product-title { font-weight: 700; font-size: 1.1rem; margin-bottom: 0.5rem; color: #333; min-height: 44px; }
+.price { color: #e91e63; font-weight: 800; font-size: 1.2rem; margin-bottom: 15px; }
+.buy-now {
+    background: #fceaea;
+    border: none;
+    width: 100%;
+    padding: 0.7rem;
+    border-radius: 40px;
+    font-weight: 700;
+    color: #c2185b;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.buy-now:hover { background: #e91e63; color: white; }
+.badge-bestseller::after {
+    content: "⭐ BESTSELLER";
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #e91e63;
+    color: white;
+    font-size: 0.7rem;
+    padding: 0.2rem 0.8rem;
+    border-radius: 20px;
+}
+
+/* ==========================================================================
+   5. ABOUT PAGE
+   ========================================================================== */
+.about-hero { text-align: center; margin-bottom: 3rem; }
+.mission-card {
+    background: linear-gradient(135deg, #ffe6ec, #fff0f3);
+    border-radius: 2rem;
+    padding: 3rem;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin: 3rem 0;
+}
+.stat-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 1.5rem;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+.stat-number { font-size: 2.5rem; font-weight: 800; color: #e91e63; }
+
+/* ==========================================================================
+   6. CONTACT PAGE
+   ========================================================================== */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 2rem;
+    background: white;
+    border-radius: 2rem;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+.contact-info-side {
+    background: linear-gradient(135deg, #e91e63, #ff6b8f);
+    color: white;
+    padding: 2.5rem;
+}
+.contact-detail { display: flex; align-items: center; gap: 1rem; margin: 1.5rem 0; }
+.contact-detail i { font-size: 1.5rem; width: 2rem; }
+.social-links { display: flex; gap: 1rem; margin-top: 2rem; }
+.social-links a {
+    background: rgba(255,255,255,0.2);
+    padding: 0.7rem 1.2rem;
+    border-radius: 2rem;
+    color: white;
+    text-decoration: none;
+    transition: 0.2s;
+}
+.social-links a:hover { background: white; color: #e91e63; transform: translateY(-3px); }
+.contact-form-side { padding: 2.5rem; }
+.form-group { margin-bottom: 1.5rem; }
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #f0c5d1;
+    border-radius: 1rem;
+    font-family: inherit;
+}
+.form-group input:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: #e91e63;
+    box-shadow: 0 0 0 3px rgba(233,30,99,0.1);
+}
+
+/* ==========================================================================
+   7. CART DRAWER & TOAST MESSAGES
+   ========================================================================== */
+.cart-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(4px);
+    z-index: 1200;
+    visibility: hidden;
+    opacity: 0;
+    transition: 0.2s;
+}
+.cart-overlay.open { visibility: visible; opacity: 1; }
+.cart-drawer {
+    position: fixed;
+    top: 0;
+    right: -450px;
+    width: 100%;
+    max-width: 450px;
+    height: 100%;
+    background: white;
+    z-index: 1300;
+    transition: right 0.3s;
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+}
+.cart-drawer.open { right: 0; }
+.cart-items { flex: 1; overflow-y: auto; }
+.cart-item {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #ffe4e8;
+}
+.cart-item-img { width: 70px; height: 70px; object-fit: cover; border-radius: 12px; }
+.cart-qty button { background: #f0eef2; border: none; width: 26px; border-radius: 30px; cursor: pointer; }
+.checkout-btn {
+    background: #e91e63;
+    color: white;
+    width: 100%;
+    padding: 0.9rem;
+    border: none;
+    border-radius: 50px;
+    font-weight: bold;
+    margin-top: 1rem;
+    cursor: pointer;
+}
+.toast-message {
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #1f1f2b;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 50px;
+    z-index: 1400;
+    animation: fadeUp 0.3s ease;
+}
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateX(-50%) translateY(20px);}
+    to { opacity: 1; transform: translateX(-50%) translateY(0);}
+}
+
+/* ==========================================================================
+   8. FOOTER
+   ========================================================================== */
+.footer { background: #0a0a12; color: #e2e2e8; margin-top: 4rem; position: relative; }
+.footer-wave { position: absolute; top: -50px; left: 0; width: 100%; overflow: hidden; line-height: 0; }
+.footer-wave svg { position: relative; display: block; width: calc(100% + 1.3px); height: 50px; }
+.footer-container { max-width: 1280px; margin: 0 auto; padding: 3rem 2rem 2rem; }
+.footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2.5rem; margin-bottom: 2.5rem; }
+.footer-col h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+    background: linear-gradient(135deg, #ff7b9c, #e91e63);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    display: inline-block;
+}
+.footer-col h4 { font-size: 1.1rem; margin-bottom: 1rem; color: #fff; position: relative; display: inline-block; }
+.footer-col h4::after { content: ''; position: absolute; bottom: -5px; left: 0; width: 40px; height: 2px; background: #e91e63; border-radius: 2px; }
+.footer-col p { color: #a0a0b0; line-height: 1.6; font-size: 0.9rem; }
+.footer-links { list-style: none; }
+.footer-links li { margin-bottom: 0.7rem; }
+.footer-links a {
+    color: #a0a0b0;
+    text-decoration: none;
+    transition: all 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+}
+.footer-links a:hover { color: #e91e63; transform: translateX(5px); }
+.newsletter-form { display: flex; gap: 0.5rem; margin-top: 1rem; flex-wrap: wrap; }
+.newsletter-input {
+    flex: 1; padding: 0.8rem; border: 1px solid #2a2a35; background: #1a1a24; border-radius: 50px; color: white; font-family: inherit;
+}
+.newsletter-input:focus { outline: none; border-color: #e91e63; }
+.newsletter-btn { background: #e91e63; border: none; padding: 0.8rem 1.5rem; border-radius: 50px; color: white; font-weight: 600; cursor: pointer; transition: 0.2s; }
+.newsletter-btn:hover { background: #c2185b; transform: scale(1.02); }
+.social-icons-footer { display: flex; gap: 1rem; margin-top: 1rem; }
+.social-icons-footer a {
+    background: #1a1a24; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #e2e2e8; text-decoration: none; transition: all 0.2s; font-size: 1.2rem;
+}
+.social-icons-footer a:hover { background: #e91e63; color: white; transform: translateY(-5px); }
+.payment-icons { display: flex; gap: 0.8rem; margin-top: 1rem; flex-wrap: wrap; }
+.payment-icons i { font-size: 2rem; color: #a0a0b0; transition: 0.2s; }
+.payment-icons i:hover { color: #e91e63; }
+.footer-bottom { border-top: 1px solid #1a1a24; padding-top: 1.5rem; text-align: center; font-size: 0.8rem; color: #6a6a7a; }
+.footer-bottom a { color: #e91e63; text-decoration: none; }
+
+/* ==========================================================================
+   9. RESPONSIVE MEDIA QUERIES
+   ========================================================================== */
+@media (max-width: 768px) {
+    .footer-grid { grid-template-columns: 1fr; text-align: center; }
+    .footer-col h4::after { left: 50%; transform: translateX(-50%); }
+    .social-icons-footer, .payment-icons { justify-content: center; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .nav-container { flex-direction: column; gap: 0.8rem; }
+    .hero { flex-direction: column; text-align: center; padding: 2rem 1.5rem; }
+    .hero-image { text-align: center; }
+}

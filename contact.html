@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Glisty Skincare | Contact</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="glass-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Glisty</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active-page">Contact</a></li>
+                <li><div class="cart-icon" id="cartIconBtn"><i class="fa-solid fa-bag-shopping"></i><span class="cart-count" id="cartCount">0</span></div></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="container">
+            <div class="section-title">📬 Let's Connect</div>
+            <div class="contact-grid">
+                <div class="contact-info-side">
+                    <h3>We'd love to hear from you</h3>
+                    <div class="contact-detail"><i class="fa-regular fa-envelope"></i> hello@glistybeauty.com</div>
+                    <div class="contact-detail"><i class="fa-regular fa-phone"></i> +1 (888) 430-2677</div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                        <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+                    </div>
+                </div>
+                <div class="contact-form-side">
+                    <form id="contactForm">
+                        <div class="form-group"><input type="text" id="contactName" placeholder="Your name" required></div>
+                        <div class="form-group"><input type="email" id="contactEmail" placeholder="Email" required></div>
+                        <div class="form-group"><textarea rows="4" id="contactMsg" placeholder="Message" required></textarea></div>
+                        <button type="submit" class="btn-primary" style="width:100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="cartOverlay" class="cart-overlay"></div>
+    <div id="cartDrawer" class="cart-drawer">
+        <div class="cart-header" style="display:flex; justify-content:space-between; margin-bottom:1rem;">
+            <span><i class="fa-solid fa-bag-shopping"></i> Your Cart</span>
+            <button class="close-cart" id="closeCartBtn" style="background:none; border:none; font-size:1.5rem;">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItemsList"></div>
+        <div class="cart-footer">
+            <div class="cart-total" style="display:flex; justify-content:space-between; margin-bottom:10px;">
+                <span>Total:</span><span id="cartTotalPrice">$0.00</span>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">Checkout →</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container" style="text-align: center; padding: 2rem;">
+            <p>© 2026 Glisty Skincare — All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

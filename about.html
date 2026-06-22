@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Glisty Skincare | About</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="glass-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Glisty</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html" class="active-page">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><div class="cart-icon" id="cartIconBtn"><i class="fa-solid fa-bag-shopping"></i><span class="cart-count" id="cartCount">0</span></div></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="container">
+            <div class="about-hero">
+                <h1>Our Story</h1>
+                <p style="font-size:1.2rem; color:#666;">Radiant skin, clean conscience</p>
+            </div>
+            <div class="mission-card">
+                <i class="fa-solid fa-heart" style="font-size:3rem; color:#e91e63;"></i>
+                <h2 style="margin:1rem 0;">Clean Beauty For All</h2>
+                <p>Glisty was born in 2020 with a radical mission: create skincare that's potent, pure, and kind to our planet.</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card"><div class="stat-number">50K+</div><div>Happy Customers</div></div>
+                <div class="stat-card"><div class="stat-number">12</div><div>Beauty Awards</div></div>
+                <div class="stat-card"><div class="stat-number">100%</div><div>Cruelty-Free</div></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="cartOverlay" class="cart-overlay"></div>
+    <div id="cartDrawer" class="cart-drawer">
+        <div class="cart-header" style="display:flex; justify-content:space-between; margin-bottom:1rem;">
+            <span><i class="fa-solid fa-bag-shopping"></i> Your Cart</span>
+            <button class="close-cart" id="closeCartBtn" style="background:none; border:none; font-size:1.5rem;">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItemsList"></div>
+        <div class="cart-footer">
+            <div class="cart-total" style="display:flex; justify-content:space-between; margin-bottom:10px;">
+                <span>Total:</span><span id="cartTotalPrice">$0.00</span>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">Checkout →</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container" style="text-align: center; padding: 2rem;">
+            <p>© 2026 Glisty Skincare — All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
